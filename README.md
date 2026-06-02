@@ -2,7 +2,7 @@
 Desenvolvimento sustentável
 é o modelo de crescimento econômico, social e político que supre as necessidades do presente sem esgotar os recursos naturais.
 
-Os Três Pilares da Sustentabilidade!
+# Os Três Pilares da Sustentabilidade!
 
 Ambiental: Uso racional dos recursos naturais, conservação da biodiversidade e redução da poluição e emissões de carbono.
 
@@ -10,7 +10,7 @@ Econômico: Crescimento financeiro e inovação tecnológica alinhados à respon
 
 Social: Garantia de qualidade de vida, erradicação da pobreza e redução de desigualdades, assegurando direitos básicos, saúde e educação para todos.
 
-Os Objetivos de Desenvolvimento Sustentável (ODS)
+# Os Objetivos de Desenvolvimento Sustentável (ODS)
 
 Em 2015, a Organização das Nações Unidas (ONU) estabeleceu a Agenda 2030, que engloba 17 Objetivos de Desenvolvimento Sustentável (ODS). Esses objetivos orientam governos, empresas e cidadãos em escala global. Conhecidos como os "5 P's", eles se dividem em:
 
