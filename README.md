@@ -24,7 +24,7 @@ Em 2015, a Organização das Nações Unidas (ONU) estabeleceu a Agenda 2030, qu
 
 5 Parcerias: Implementar a agenda através de cooperação global.
 
-A Importância no Cenário Atual!
+# A Importância no Cenário Atual!
 
 Adotar o desenvolvimento sustentável deixou de ser uma escolha e tornou-se uma urgência global para evitar o esgotamento de recursos naturais. Setores empresariais e sociedade civil têm buscado alinhar suas práticas diárias e modelos de negócios a essa realidade.
 
